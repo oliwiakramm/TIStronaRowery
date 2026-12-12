@@ -62,6 +62,8 @@ $uslugi = $pdo->query('SELECT id, nazwa, cena, popularnosc FROM uslugi ORDER BY 
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Panel – Szprycha</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="panel.css">
 </head>
 <body class="bg-light">
 

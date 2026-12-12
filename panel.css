@@ -1,0 +1,43 @@
+/* Panel i logowanie: Bootstrap zostaje, tu tylko dopasowanie do stylu strony
+   (jasnoszare tło, ciemne pigułki, pastelowe panele, duże bezszeryfowe nagłówki). */
+:root {
+  --bs-body-bg: #f2f1ee;
+  --bs-body-color: #1f1f1f;
+  --bs-body-font-family: "Inter Tight", "Inter", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --bs-border-color: #d9d7d2;
+  --bs-border-radius: 16px;
+  --bs-link-color-rgb: 31, 31, 31;
+  --bs-link-hover-color-rgb: 100, 98, 94;
+  --bs-secondary-color: #64625e;
+}
+body.bg-light { background: #f2f1ee !important; }
+
+h1, h2, .h3, .h4, .h5 { font-weight: 500; letter-spacing: -.03em; }
+
+.navbar { margin: 12px; border-radius: 999px; }
+.navbar.bg-dark { background: #262626 !important; }
+.navbar-brand { font-weight: 600; text-transform: lowercase; letter-spacing: -.02em; }
+
+.card { border: 0; border-radius: 28px; background: #d6d8cc; }
+.card.shadow-sm { box-shadow: none !important; }
+
+.btn { border-radius: 999px; font-weight: 500; padding-left: 1.2rem; padding-right: 1.2rem; }
+.btn-primary {
+  --bs-btn-bg: #262626; --bs-btn-border-color: #262626; --bs-btn-color: #fff;
+  --bs-btn-hover-bg: #3a3a3a; --bs-btn-hover-border-color: #3a3a3a; --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: #000; --bs-btn-active-border-color: #000;
+  --bs-btn-focus-shadow-rgb: 38, 38, 38;
+}
+.btn-outline-secondary { --bs-btn-color: #1f1f1f; --bs-btn-border-color: #1f1f1f; --bs-btn-hover-bg: #1f1f1f; --bs-btn-hover-border-color: #1f1f1f; }
+
+.form-control { border: 0; border-bottom: 1px solid #1f1f1f; border-radius: 0; background: transparent; padding: .55rem 0; }
+.form-control:focus { border-color: #1f1f1f; box-shadow: 0 1px 0 #1f1f1f; background: transparent; }
+.form-label { color: #3f3d3a; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
+
+.table-responsive { border-radius: 28px; background: #fbfaf8; padding: .5rem 1.25rem; }
+.table { --bs-table-bg: transparent; --bs-table-striped-bg: #f2f1ee; --bs-table-hover-bg: #ebe9e4; margin-bottom: 0; }
+.table thead th { color: #64625e; font-size: .75rem; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; }
+
+.alert { border: 0; border-radius: 16px; }
+.alert-success { background: #d6d8cc; color: #1f1f1f; }
+.alert-danger { background: #c9bcbf; color: #4a1f26; }
