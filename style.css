@@ -25,6 +25,9 @@
 
 * { box-sizing: border-box; }
 
+/* zabezpieczenie: nic nie może poszerzyć strony i dać przewijania w bok */
+html, body { overflow-x: clip; max-width: 100%; }
+
 /* płynny zjazd do sekcji po kliknięciu w menu zamiast przeskoku */
 html { scroll-behavior: smooth; }
 section, footer { scroll-margin-top: 24px; }   /* sekcja zatrzymuje się z małym odstępem od góry */
@@ -550,7 +553,7 @@ footer a { color: #fff; }
 .contact__note { margin: 0 0 24px; color: #cfcdc8; max-width: 40ch; }
 
 /* jadący rower w ciemnej sekcji */
-.road { position: relative; height: 56px; margin: 56px 0 0; border-bottom: 1px solid #444; }
+.road { position: relative; height: 56px; margin: 56px 0 0; border-bottom: 1px solid #444; overflow: hidden; }   /* rower znika za krawędzią zamiast poszerzać stronę */
 .road__rider { position: absolute; left: 0; bottom: 0; width: 100%; animation: ride 12s linear infinite; }
 .road__rider svg { display: block; width: 70px; height: auto; }
 .road__rider .ln { fill: none; stroke: var(--mauve); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
