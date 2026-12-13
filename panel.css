@@ -1,5 +1,4 @@
-/* Panel i logowanie: Bootstrap zostaje, tu tylko dopasowanie do stylu strony
-   (jasnoszare tło, ciemne pigułki, pastelowe panele, duże bezszeryfowe nagłówki). */
+
 :root {
   --bs-body-bg: #f2f1ee;
   --bs-body-color: #1f1f1f;
